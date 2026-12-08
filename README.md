@@ -14,10 +14,9 @@ and restart the terminal if your shell has not been initialized for Conda.
 Create a dedicated training environment:
 
 ```sh
-conda create --name biocomp-training --override-channels --channel conda-forge python=3.10 pip
-conda activate biocomp-training
+conda create -n biocomposite-stiffness-trainer python=3.10 pip
+conda activate biocomposite-stiffness-trainer
 python -m pip install -r requirements.txt
-python -m pip check
 ```
 
 Verify the imports:
